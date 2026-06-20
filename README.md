@@ -106,16 +106,9 @@ These slicers allow dynamic exploration of sales data by different dimensions.
 
 ---
 
-## 🤝 Contributions
-
-Have ideas to improve this dashboard or want to contribute?  
-Fork the repo, submit a pull request, or open an issue!
-
----
 
 ## 👨‍💻 Author
 
-**Viraj Shinde**  
-📍 Pune, India  
-🔗 [LinkedIn](https://www.linkedin.com/in/viraj-shinde26/)  
+**Muchu Ashok**  
+📍 Hyderabad, India  
 💬 Open to data projects, dashboarding, and analytics roles.
